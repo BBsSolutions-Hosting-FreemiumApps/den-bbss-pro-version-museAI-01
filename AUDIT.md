@@ -38,12 +38,12 @@
 - Video pas na klik (facade), formulier faalt niet meer stil: het zet het
   bericht klaar om te kopiëren tot er een echt endpoint is.
 - Canonical naar den.bbss.pro, demo op noindex (geen dubbele SEO).
-- Foto's verwijzen nog naar den.bbss.pro/images/… omdat ze niet in Git staan.
+- Foto's staan sinds 22 dec 2026 in de repo onder images/ en de site verwijst lokaal.
 
 ## Open punten voor Ben / de band
 
-1. Foto's (logo, hero, ferenc, robbert, gallerij 1-4, cd-cover, tshirt)
-   in de repo zetten, zodat de site zelfstandig is.
+1. ~~Foto's in de repo zetten~~ — gedaan op 22 dec 2026: 10 bestanden
+   onder images/, site verwijst lokaal en is zelfstandig.
 2. Formulier-endpoint kiezen (n8n-webhook / Formspree / Web3Forms) of
    e-mailadres aanleveren.
 3. Volledige biografieën, blogtekst en liedtekst(en) aanleveren.

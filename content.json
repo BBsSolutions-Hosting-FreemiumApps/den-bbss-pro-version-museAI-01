@@ -4,20 +4,20 @@
     "tagline": "Vrolijke protestliedjes",
     "intro": "De Narrentiefjes zijn Ferenc en Robbert, een exclusief zangduo dat vrolijke protestliedjes zingt over allerhande gezellige rampspoed. Wilt u ook getuigen zijn van onze locale tot globale ellende? Dan zetten wij ook graag bij u onze voet tussen de deur om onze blijde boodschap bij u aan huis te doen. Neem hiertoe gerust contact op via ons contactformulier. Voldoende wc papier is gewenst.",
     "cta": "Maak verbinding met ons",
-    "heroBeeld": "https://den.bbss.pro/images/hero.jpg"
+    "heroBeeld": "images/hero.jpg"
   },
   "leden": [
     {
       "naam": "Ferenc",
       "rol": "Zang en diverse instrumenten",
       "tekst": "Ferenc zingt al 35 jaar zijn eigen wijsjes die hij zelf begeleidt met gitaar, (contra)bas, ukelele, keyboards en diverse percussie instrumenten.",
-      "beeld": "https://den.bbss.pro/images/ferenc.jpg"
+      "beeld": "images/ferenc.jpg"
     },
     {
       "naam": "Robbert",
       "rol": "Zang, akoestische gitaar en ukelele",
       "tekst": "Robbert is een rijk bedeeld man. Als vader van twee prachtkinderen en een geweldige vrouw woonachtig in hartje Nederland - Utrecht.",
-      "beeld": "https://den.bbss.pro/images/robbert.jpg"
+      "beeld": "images/robbert.jpg"
     }
   ],
   "genoeg": [
@@ -51,22 +51,22 @@
   "gallerij": [
     {
       "datum": "2026-07-18",
-      "beeld": "https://den.bbss.pro/images/gallerij-1.jpg",
+      "beeld": "images/gallerij-1.jpg",
       "bijschrift": "Bekijk de hele video \"Zonder boer geen voer\" nu op YouTube."
     },
     {
       "datum": "2026-07-12",
-      "beeld": "https://den.bbss.pro/images/gallerij-2.jpg",
+      "beeld": "images/gallerij-2.jpg",
       "bijschrift": "Er gebeurt veel op ons platte landje en met onze natuur: de boeren worden uitverkocht."
     },
     {
       "datum": "2026-06-27",
-      "beeld": "https://den.bbss.pro/images/gallerij-3.jpg",
+      "beeld": "images/gallerij-3.jpg",
       "bijschrift": "De Narrentiefjes live op zondag 28 juni op het pleintje bij Rietspinner 2 te Leusden."
     },
     {
       "datum": "2026-05-05",
-      "beeld": "https://den.bbss.pro/images/gallerij-4.jpg",
+      "beeld": "images/gallerij-4.jpg",
       "bijschrift": "11 april speelden de Narrentiefjes in De Loft tijdens het Tilburg Maakt festival."
     }
   ],
@@ -75,13 +75,13 @@
       "naam": "Onze debuut CD: De Narrentiefjes",
       "prijs": "€ 10,00",
       "noot": "Binnenkort verkrijgbaar!",
-      "beeld": "https://den.bbss.pro/images/cd-cover.png"
+      "beeld": "images/cd-cover.png"
     },
     {
       "naam": "Band T-shirt",
       "prijs": "€ 10,00",
       "noot": "100% biologisch katoenen t-shirt met origineel De Narrentiefjes-artwork. Verkrijgbaar in maten S t/m XXL.",
-      "beeld": "https://den.bbss.pro/images/tshirt.jpg"
+      "beeld": "images/tshirt.jpg"
     }
   ],
   "agenda": [
